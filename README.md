@@ -1,53 +1,45 @@
-# Stock Screening Tool
+# Stock Screening Tool with Interactive Charts
 
-## Overview
-The Stock Screening Tool is a web application that allows users to screen stocks based on various criteria using live data from TradingView. The application provides a user-friendly interface to filter stocks and view detailed information about each stock.
+A sophisticated React-based stock screening tool that provides real-time market data analysis with interactive charts and breakout detection.
 
-## Features
-- Live stock data retrieval from TradingView API
-- Customizable screening filters (e.g., price range, market cap)
-- Display of stock information in a user-friendly format
-- Responsive design for optimal viewing on different devices
+## 🚀 Features
 
-## Project Structure
+### 📊 Interactive Charts
+- **7-day price trend visualization** using Recharts
+- **Color-coded trends** (green for positive, red for negative)
+- **Interactive tooltips** with price, date, and volume data
+- **Responsive design** for all screen sizes
+- **Professional styling** with smooth animations
+
+### 📈 Stock Analysis
+- **Real-time data** from Alpha Vantage API
+- **Breakout analysis** with 5-factor technical scoring
+- **50+ stock universe** across 10 categories
+- **Configurable stock pools** (Basic, Standard, Comprehensive)
+- **Advanced filtering** by price, volume, market cap, and sectors
+
+### 🛠 Technical Features
+- **React 18** with TypeScript
+- **Comprehensive testing** with Jest (50 passing tests)
+- **Professional webpack** development environment
+- **Hot reload** for development
+- **Production-ready** build system
+
+## 🏁 Quick Start
+
+```bash
+# Clone the repository
+git clone <repository-url>
+cd stock-screening-tool
+
+# Install dependencies
+npm install
+
+# Start the development server
+./quick-start.sh
 ```
-stock-screening-tool
-├── src
-│   ├── app.ts                # Entry point of the application
-│   ├── components            # React components
-│   │   ├── StockList.tsx     # Component to display list of stocks
-│   │   ├── ScreeningFilters.tsx # Component for screening filters
-│   │   └── StockCard.tsx     # Component to display individual stock info
-│   ├── services              # Services for API interaction
-│   │   ├── tradingViewAPI.ts # Functions to fetch data from TradingView
-│   │   └── dataProcessor.ts   # Functions to process API data
-│   ├── types                 # Type definitions
-│   │   ├── stock.ts          # Stock data structure
-│   │   └── api.ts            # API response types
-│   ├── utils                 # Utility functions
-│   │   └── helpers.ts        # Common helper functions
-│   └── styles                # CSS styles
-│       └── main.css          # Main stylesheet
-├── public
-│   └── index.html            # Main HTML file
-├── package.json              # NPM configuration
-├── tsconfig.json             # TypeScript configuration
-└── README.md                 # Project documentation
-```
 
-## Installation
-1. Clone the repository:
-   ```
-   git clone <repository-url>
-   ```
-2. Navigate to the project directory:
-   ```
-   cd stock-screening-tool
-   ```
-3. Install the dependencies:
-   ```
-   npm install
-   ```
+The application will open at `http://localhost:8200`
 
 ## Usage
 1. Start the development server:
