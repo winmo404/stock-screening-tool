@@ -1,0 +1,15 @@
+#!/bin/bash
+
+# Simple launcher - just run this command
+echo "🚀 Stock Screening Tool"
+echo "📍 Starting server on http://localhost:8200"
+echo "🌐 Browser will open in 3 seconds..."
+echo ""
+
+cd /Users/mac/Dropbox/StockTool/stock-screening-tool
+
+# Open browser after delay
+(sleep 3 && open http://localhost:8200) &
+
+# Start the server
+npm start
